@@ -14,7 +14,7 @@ import io.github.mattidragon.tlaapi.impl.eiv.EivImplementation;
 import net.minecraft.item.ItemStack;
 
 @Mixin(value = ItemFilters.class, remap = false)
-abstract class MixinItemFilters {
+abstract class ItemFiltersMixin {
     @ModifyReturnValue(method = "fullStackList", at = @At("RETURN"))
     private static List<ItemStack> tla$filterFullStackList(List<ItemStack> stacks) {
         if (EivImplementation.INSTANCE == null) {
