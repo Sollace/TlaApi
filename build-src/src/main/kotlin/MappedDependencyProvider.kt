@@ -37,6 +37,9 @@ data class MappedDependencyProvider(
     }
 
     fun getOutputFileLocation(dep : MinimalExternalModuleDependency, classifier : String) : File {
+        try {
+            Files.createDirectories(nioPath.of(outputFilesDir))
+        } catch (e : Exception) {}
         return File("${outputFilesDir}/${getBaseName(dep, classifier)}")
     }
 

@@ -18,7 +18,7 @@ abstract class MappedDependencyExtension(
     private val project : Project
 ) {
     operator fun invoke(mavenServer : String, dependency : Provider<MinimalExternalModuleDependency>, pathFilter : String) : Provider<ExternalModuleDependency> {
-        val provider = MappedDependencyProvider(mavenServer, dependency, pathFilter, "${project.rootDir}/lib", project.gradle.getStartParameter().isRefreshDependencies())
+        val provider = MappedDependencyProvider(mavenServer, dependency, pathFilter, "${project.rootDir}/build/remapdeps-cache", project.gradle.getStartParameter().isRefreshDependencies())
         project.tasks.named("clean") {
             doLast {
                 provider.getOutputs().get().forEach { it.delete() }

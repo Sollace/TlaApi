@@ -15,7 +15,7 @@ reckon {
 
 subprojects {
     repositories {
-        flatDir({ dirs(File(rootDir, "lib")) })
+        flatDir({ dirs(File(rootDir, "build/remapdeps-cache")) })
 
         maven("https://api.modrinth.com/maven")
         maven("https://maven.shedaniel.me/")
