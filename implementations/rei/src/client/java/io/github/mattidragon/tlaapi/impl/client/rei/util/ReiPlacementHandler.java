@@ -2,7 +2,7 @@ package io.github.mattidragon.tlaapi.impl.client.rei.util;
 
 import java.util.Objects;
 
-import io.github.mattidragon.tlaapi.impl.Untyped;
+import dev.mattidragon.tlaapi.impl.Untyped;
 import io.github.mattidragon.tlaapi.impl.rei.ReiImplementation;
 import io.github.mattidragon.tlaapi.impl.rei.ReiTlaRecipe;
 import me.shedaniel.rei.api.client.registry.transfer.simple.SimpleTransferHandler;

@@ -4,16 +4,16 @@
   "schemaVersion": 1,
   "entrypoints": {
     "main": [
-      "io.github.mattidragon.tlaapi.testmod.content.TestMod"
+      "dev.mattidragon.tlaapi.testmod.content.TestMod"
     ],
     "client": [
-      "io.github.mattidragon.tlaapi.testmod.content.TestModClient"
+      "dev.mattidragon.tlaapi.testmod.content.TestModClient"
     ],
     "tla-api": [
-      "io.github.mattidragon.tlaapi.testmod.TestPlugin"
+      "dev.mattidragon.tlaapi.testmod.TestPlugin"
     ],
     "tla-api-client": [
-      "io.github.mattidragon.tlaapi.testmod.TestPluginClient"
+      "dev.mattidragon.tlaapi.testmod.TestPluginClient"
     ]
   }
 }

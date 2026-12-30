@@ -1,11 +1,12 @@
 package io.github.mattidragon.tlaapi.api.client.gui;
 
-import io.github.mattidragon.tlaapi.api.recipe.TlaIngredient;
-import io.github.mattidragon.tlaapi.impl.PluginsExtend;
 import net.minecraft.text.Text;
 
 import java.util.Arrays;
 import java.util.List;
+
+import dev.mattidragon.tlaapi.api.recipe.TlaIngredient;
+import dev.mattidragon.tlaapi.impl.PluginsExtend;
 
 /**
  * Configuration options for a slot widget in a recipe gui.

@@ -1,7 +1,7 @@
 package io.github.mattidragon.tlaapi.impl.client.rei.util;
 
-import io.github.mattidragon.tlaapi.api.recipe.CategoryIcon;
-import io.github.mattidragon.tlaapi.impl.TlaApi;
+import dev.mattidragon.tlaapi.api.recipe.CategoryIcon;
+import dev.mattidragon.tlaapi.impl.TlaApi;
 import io.github.mattidragon.tlaapi.impl.rei.ReiUtil;
 import me.shedaniel.math.Dimension;
 import me.shedaniel.math.Point;

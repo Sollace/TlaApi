@@ -1,8 +1,8 @@
 package io.github.mattidragon.tlaapi.api.client;
 
+import dev.mattidragon.tlaapi.api.recipe.TlaRecipe;
+import dev.mattidragon.tlaapi.impl.PluginsExtend;
 import io.github.mattidragon.tlaapi.api.client.gui.GuiBuilder;
-import io.github.mattidragon.tlaapi.api.recipe.TlaRecipe;
-import io.github.mattidragon.tlaapi.impl.PluginsExtend;
 
 /**
  * Builds a GUI for a recipe.

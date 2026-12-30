@@ -1,6 +1,5 @@
 package io.github.mattidragon.tlaapi.impl.client.rei;
 
-import io.github.mattidragon.tlaapi.api.recipe.TlaCategory;
 import io.github.mattidragon.tlaapi.impl.client.TlaApiClient;
 import io.github.mattidragon.tlaapi.impl.client.rei.util.TlaWidgets;
 import io.github.mattidragon.tlaapi.impl.rei.TlaDisplay;
@@ -12,6 +11,8 @@ import me.shedaniel.rei.api.common.category.CategoryIdentifier;
 import net.minecraft.text.Text;
 
 import java.util.List;
+
+import dev.mattidragon.tlaapi.api.recipe.TlaCategory;
 
 public class TlaDisplayCategory implements DisplayCategory<TlaDisplay> {
     private final CategoryIdentifier<TlaDisplay> id;

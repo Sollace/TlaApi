@@ -1,7 +1,5 @@
 package io.github.mattidragon.tlaapi.impl.rei;
 
-import io.github.mattidragon.tlaapi.api.recipe.TlaRecipe;
-import io.github.mattidragon.tlaapi.impl.Untyped;
 import me.shedaniel.rei.api.common.category.CategoryIdentifier;
 import me.shedaniel.rei.api.common.display.Display;
 import me.shedaniel.rei.api.common.display.DisplaySerializer;
@@ -16,6 +14,9 @@ import java.util.Optional;
 
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
+
+import dev.mattidragon.tlaapi.api.recipe.TlaRecipe;
+import dev.mattidragon.tlaapi.impl.Untyped;
 
 public class TlaDisplay implements Display {
     private final CategoryIdentifier<?> category;

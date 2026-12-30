@@ -1,8 +1,8 @@
 package io.github.mattidragon.tlaapi.impl.rei;
 
 import dev.architectury.fluid.FluidStack;
-import io.github.mattidragon.tlaapi.api.recipe.TlaIngredient;
-import io.github.mattidragon.tlaapi.api.recipe.TlaStack;
+import dev.mattidragon.tlaapi.api.recipe.TlaIngredient;
+import dev.mattidragon.tlaapi.api.recipe.TlaStack;
 import me.shedaniel.rei.api.common.entry.EntryIngredient;
 import me.shedaniel.rei.api.common.entry.EntryStack;
 import me.shedaniel.rei.api.common.util.EntryStacks;

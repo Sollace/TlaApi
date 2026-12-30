@@ -1,7 +1,7 @@
 package io.github.mattidragon.tlaapi.impl.rei;
 
-import io.github.mattidragon.tlaapi.api.plugin.PluginLoader;
-import io.github.mattidragon.tlaapi.api.plugin.RecipeViewer;
+import dev.mattidragon.tlaapi.api.plugin.PluginLoader;
+import dev.mattidragon.tlaapi.api.plugin.RecipeViewer;
 import me.shedaniel.rei.api.common.display.DisplaySerializerRegistry;
 import me.shedaniel.rei.api.common.entry.comparison.FluidComparatorRegistry;
 import me.shedaniel.rei.api.common.entry.comparison.ItemComparatorRegistry;

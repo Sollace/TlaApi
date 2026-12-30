@@ -1,6 +1,6 @@
 package io.github.mattidragon.tlaapi.api.client.plugin;
 
-import io.github.mattidragon.tlaapi.impl.PluginOnly;
+import dev.mattidragon.tlaapi.impl.PluginOnly;
 
 /**
  * This interface serves as the entrypoint for all plugins to the TLA API.

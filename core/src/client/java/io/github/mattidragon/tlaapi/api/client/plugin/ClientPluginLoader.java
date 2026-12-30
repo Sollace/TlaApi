@@ -1,6 +1,6 @@
 package io.github.mattidragon.tlaapi.api.client.plugin;
 
-import io.github.mattidragon.tlaapi.impl.ImplementationOnly;
+import dev.mattidragon.tlaapi.impl.ImplementationOnly;
 import io.github.mattidragon.tlaapi.impl.client.TlaApiClient;
 
 /**

@@ -1,6 +1,6 @@
 package io.github.mattidragon.tlaapi.api.client.gui;
 
-import io.github.mattidragon.tlaapi.impl.PluginsExtend;
+import dev.mattidragon.tlaapi.impl.PluginsExtend;
 import net.minecraft.client.gui.Drawable;
 
 /**

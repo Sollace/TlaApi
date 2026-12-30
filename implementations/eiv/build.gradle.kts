@@ -10,7 +10,7 @@ plugins {
 tla {
     modid = "eiv"
     displayname = "Extended Item View"
-    entrypoints.putAll(mapOf("eiv" to "io.github.mattidragon.tlaapi.impl.eiv.TlaApiEivPlugin"))
+    entrypoints.putAll(mapOf("eiv" to "dev.mattidragon.tlaapi.impl.eiv.TlaApiEivPlugin"))
     mixins.add("tlaeiv")
 }
 

@@ -6,7 +6,7 @@ plugins {
     id("minecraft-versions-range")
 }
 
-group = "io.github.mattidragon"
+group = "dev.mattidragon"
 
 reckon {
     scopeFromProp()

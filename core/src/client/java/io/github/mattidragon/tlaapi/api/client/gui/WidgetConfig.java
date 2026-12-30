@@ -1,10 +1,11 @@
 package io.github.mattidragon.tlaapi.api.client.gui;
 
-import io.github.mattidragon.tlaapi.impl.PluginsExtend;
 import net.minecraft.text.Text;
 
 import java.util.Arrays;
 import java.util.List;
+
+import dev.mattidragon.tlaapi.impl.PluginsExtend;
 
 /**
  * Provides configuration options available for all widgets.

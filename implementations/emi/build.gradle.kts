@@ -11,7 +11,7 @@ plugins {
 tla {
     modid = "emi"
     displayname = "EMI"
-    entrypoints.putAll(mapOf("emi" to "io.github.mattidragon.tlaapi.impl.emi.TlaApiEmiPlugin"))
+    entrypoints.putAll(mapOf("emi" to "dev.mattidragon.tlaapi.impl.emi.TlaApiEmiPlugin"))
 }
 
 dependencies {

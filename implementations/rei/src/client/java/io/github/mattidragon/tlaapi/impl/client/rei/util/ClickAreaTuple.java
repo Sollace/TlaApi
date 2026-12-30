@@ -2,8 +2,8 @@ package io.github.mattidragon.tlaapi.impl.client.rei.util;
 
 import java.util.function.Function;
 
+import dev.mattidragon.tlaapi.api.recipe.TlaCategory;
 import io.github.mattidragon.tlaapi.api.client.gui.TlaBounds;
-import io.github.mattidragon.tlaapi.api.recipe.TlaCategory;
 import io.github.mattidragon.tlaapi.impl.rei.ReiImplementation;
 import me.shedaniel.math.Rectangle;
 import me.shedaniel.rei.api.client.registry.screen.ScreenRegistry;

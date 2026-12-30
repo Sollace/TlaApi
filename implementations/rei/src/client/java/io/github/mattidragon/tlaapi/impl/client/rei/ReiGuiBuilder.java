@@ -1,11 +1,7 @@
 package io.github.mattidragon.tlaapi.impl.client.rei;
 
 import io.github.mattidragon.tlaapi.api.client.gui.*;
-import io.github.mattidragon.tlaapi.api.gui.TextureConfig;
-import io.github.mattidragon.tlaapi.api.recipe.TlaIngredient;
 import io.github.mattidragon.tlaapi.impl.rei.ReiUtil;
-import io.github.mattidragon.tlaapi.impl.TlaApi;
-import io.github.mattidragon.tlaapi.impl.Untyped;
 import io.github.mattidragon.tlaapi.impl.client.rei.util.AnimatedTextureWidget;
 import io.github.mattidragon.tlaapi.impl.client.rei.util.ReiCustomWidget;
 import io.github.mattidragon.tlaapi.impl.client.rei.util.TextureWidget;
@@ -19,6 +15,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.function.DoubleSupplier;
 import java.util.function.Function;
+
+import dev.mattidragon.tlaapi.api.gui.TextureConfig;
+import dev.mattidragon.tlaapi.api.recipe.TlaIngredient;
+import dev.mattidragon.tlaapi.impl.TlaApi;
+import dev.mattidragon.tlaapi.impl.Untyped;
 
 class ReiGuiBuilder implements GuiBuilder {
     private final List<Widget> widgets = new ArrayList<>();

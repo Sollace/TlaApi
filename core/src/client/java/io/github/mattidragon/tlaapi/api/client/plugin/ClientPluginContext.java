@@ -1,8 +1,8 @@
 package io.github.mattidragon.tlaapi.api.client.plugin;
 
+import dev.mattidragon.tlaapi.api.recipe.TlaRecipe;
+import dev.mattidragon.tlaapi.api.recipe.TlaRecipeSerializer;
 import io.github.mattidragon.tlaapi.api.client.TlaRecipeGui;
-import io.github.mattidragon.tlaapi.api.recipe.TlaRecipe;
-import io.github.mattidragon.tlaapi.api.recipe.TlaRecipeSerializer;
 
 public interface ClientPluginContext extends ClientPluginContextBackend {
     /**

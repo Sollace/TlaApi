@@ -1,9 +1,5 @@
 package io.github.mattidragon.tlaapi.api.client.gui;
 
-import io.github.mattidragon.tlaapi.api.gui.TextureConfig;
-import io.github.mattidragon.tlaapi.api.recipe.TlaIngredient;
-import io.github.mattidragon.tlaapi.api.recipe.TlaStack;
-import io.github.mattidragon.tlaapi.impl.ImplementationsExtend;
 import io.github.mattidragon.tlaapi.impl.client.SimpleCustomTlaWidget;
 import net.minecraft.client.gui.Drawable;
 import net.minecraft.text.Text;
@@ -12,6 +8,11 @@ import net.minecraft.util.Colors;
 import java.util.Arrays;
 import java.util.List;
 import java.util.function.DoubleSupplier;
+
+import dev.mattidragon.tlaapi.api.gui.TextureConfig;
+import dev.mattidragon.tlaapi.api.recipe.TlaIngredient;
+import dev.mattidragon.tlaapi.api.recipe.TlaStack;
+import dev.mattidragon.tlaapi.impl.ImplementationsExtend;
 
 /**
  * Recipe viewer agnostic GUI builder.

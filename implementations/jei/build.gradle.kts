@@ -10,7 +10,7 @@ plugins {
 tla {
     modid = "jei"
     displayname = "Just Enough Items"
-    entrypoints.putAll(mapOf("jei_mod_plugin" to "io.github.mattidragon.tlaapi.impl.jei.TlaApiJeiPlugin"))
+    entrypoints.putAll(mapOf("jei_mod_plugin" to "dev.mattidragon.tlaapi.impl.jei.TlaApiJeiPlugin"))
 }
 
 dependencies {

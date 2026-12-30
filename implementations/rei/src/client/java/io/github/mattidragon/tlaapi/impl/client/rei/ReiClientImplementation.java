@@ -3,8 +3,6 @@ package io.github.mattidragon.tlaapi.impl.client.rei;
 import io.github.mattidragon.tlaapi.api.client.StackDragHandler;
 import io.github.mattidragon.tlaapi.api.client.gui.TlaBounds;
 import io.github.mattidragon.tlaapi.api.client.plugin.ClientPluginContextBackend;
-import io.github.mattidragon.tlaapi.api.plugin.PluginContext;
-import io.github.mattidragon.tlaapi.api.recipe.TlaCategory;
 import io.github.mattidragon.tlaapi.impl.client.rei.util.ClickAreaTuple;
 import io.github.mattidragon.tlaapi.impl.client.rei.util.TlaDragHandler;
 import io.github.mattidragon.tlaapi.impl.client.rei.util.TlaExclusionZoneProvider;
@@ -16,6 +14,9 @@ import net.minecraft.client.gui.screen.ingame.HandledScreen;
 import net.minecraft.screen.ScreenHandler;
 import java.util.*;
 import java.util.function.Function;
+
+import dev.mattidragon.tlaapi.api.plugin.PluginContext;
+import dev.mattidragon.tlaapi.api.recipe.TlaCategory;
 
 class ReiClientImplementation implements ClientPluginContextBackend {
     static ReiClientImplementation INSTANCE;

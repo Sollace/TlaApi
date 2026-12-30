@@ -1,7 +1,7 @@
 {
     "required": true,
     "minVersion": "0.7",
-    "package": "io.github.mattidragon.tlaapi.impl.eiv.mixin",
+    "package": "dev.mattidragon.tlaapi.impl.eiv.mixin",
     "compatibilityLevel": "JAVA_16",
     "mixins": [
       "ItemFiltersMixin"

@@ -1,6 +1,5 @@
 package io.github.mattidragon.tlaapi.impl.client.rei.util;
 
-import io.github.mattidragon.tlaapi.api.gui.TextureConfig;
 import me.shedaniel.clothconfig2.api.animator.NumberAnimator;
 import me.shedaniel.clothconfig2.api.animator.ValueAnimator;
 import me.shedaniel.math.Rectangle;
@@ -15,6 +14,8 @@ import net.minecraft.util.math.ColorHelper;
 import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
+
+import dev.mattidragon.tlaapi.api.gui.TextureConfig;
 
 public final class TextureWidget extends WidgetWithBounds {
     private final Rectangle bounds;

@@ -1,9 +1,9 @@
 package io.github.mattidragon.tlaapi.impl.client.rei;
 
 import dev.architectury.event.EventResult;
+import dev.mattidragon.tlaapi.api.plugin.PluginLoader;
+import dev.mattidragon.tlaapi.api.plugin.RecipeViewer;
 import io.github.mattidragon.tlaapi.api.client.plugin.ClientPluginLoader;
-import io.github.mattidragon.tlaapi.api.plugin.PluginLoader;
-import io.github.mattidragon.tlaapi.api.plugin.RecipeViewer;
 import io.github.mattidragon.tlaapi.impl.client.rei.util.ReiPlacementHandler;
 import io.github.mattidragon.tlaapi.impl.rei.ReiImplementation;
 import io.github.mattidragon.tlaapi.impl.rei.ReiTlaRecipe;

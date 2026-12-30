@@ -10,11 +10,11 @@ import com.google.common.base.Suppliers;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 
-import io.github.mattidragon.tlaapi.api.recipe.TlaCategory;
-import io.github.mattidragon.tlaapi.api.recipe.TlaIngredient;
-import io.github.mattidragon.tlaapi.api.recipe.TlaRecipe;
-import io.github.mattidragon.tlaapi.api.recipe.TlaRecipeSerializer;
-import io.github.mattidragon.tlaapi.api.recipe.TlaStack;
+import dev.mattidragon.tlaapi.api.recipe.TlaCategory;
+import dev.mattidragon.tlaapi.api.recipe.TlaIngredient;
+import dev.mattidragon.tlaapi.api.recipe.TlaRecipe;
+import dev.mattidragon.tlaapi.api.recipe.TlaRecipeSerializer;
+import dev.mattidragon.tlaapi.api.recipe.TlaStack;
 import me.shedaniel.rei.api.common.display.Display;
 import net.minecraft.network.RegistryByteBuf;
 import net.minecraft.network.codec.PacketCodec;

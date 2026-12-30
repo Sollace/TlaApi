@@ -1,12 +1,13 @@
 package io.github.mattidragon.tlaapi.api.client;
 
 import io.github.mattidragon.tlaapi.api.client.gui.TlaBounds;
-import io.github.mattidragon.tlaapi.api.recipe.TlaStack;
-import io.github.mattidragon.tlaapi.impl.PluginsExtend;
 import net.minecraft.client.gui.screen.Screen;
 
 import java.util.Collection;
 import java.util.function.Function;
+
+import dev.mattidragon.tlaapi.api.recipe.TlaStack;
+import dev.mattidragon.tlaapi.impl.PluginsExtend;
 
 /**
  * A handler for dragging ghost stacks onto a screen.

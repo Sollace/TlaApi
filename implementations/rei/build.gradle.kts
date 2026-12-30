@@ -12,8 +12,8 @@ tla {
     modid = "rei"
     displayname = "Roughly Enough Items"
     entrypoints.putAll(mapOf(
-        "rei_client" to "io.github.mattidragon.tlaapi.impl.client.rei.TlaApiReiClientPlugin",
-        "rei_common" to "io.github.mattidragon.tlaapi.impl.rei.TlaApiReiCommonPlugin"
+        "rei_client" to "dev.mattidragon.tlaapi.impl.client.rei.TlaApiReiClientPlugin",
+        "rei_common" to "dev.mattidragon.tlaapi.impl.rei.TlaApiReiCommonPlugin"
     ))
 }
 
