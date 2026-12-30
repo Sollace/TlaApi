@@ -3,7 +3,10 @@ import net.fabricmc.loom.util.ZipUtils
 
 /*
    Sets up a variant of TLA targetting Neoforge.
-   This neccessarily duplicates a lot of what loader-variant is doing.
+   
+   This does two things that loader-variant does not:
+   1. It has to remap the implementations jars into srg mappings for neoforge
+   2. It generates a loom-nesting-metadata.json so neoloom doesn't produce a warning when JiJ nesting it
 */
 
 plugins {

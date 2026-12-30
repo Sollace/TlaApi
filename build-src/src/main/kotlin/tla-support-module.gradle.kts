@@ -9,6 +9,10 @@
  *   - Generated sourceset containing fabric.mod.json and neoforge.mods.toml based on values provided in the `tla` block
  *   - test_client run action which runs the game with the testclient jar on the classpath
  *   - Dependency on :core, :fabric
+ *
+ * Produces:
+ *   - *-fabric devlibs jar
+ *   - *-neoforge devlibs jar
  */
 
 plugins {
@@ -108,6 +112,8 @@ project.tasks.remapJar {
     destinationDirectory.set(project.layout.buildDirectory.map{ it.dir("devlibs") })
 }
 
+// Assembles a jar for packaging with the neoforge variant.
+// This removes the fabric.mod.json and adds the neoforge.mods.toml
 val neoforgeRemapJar = project.tasks.register<Jar>("neoforgeJar") {
     dependsOn(project.tasks.remapJar)
     from(zipTree((project.tasks.getByName("remapJar") as AbstractArchiveTask).archiveFile)) {
