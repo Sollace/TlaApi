@@ -1,3 +1,16 @@
+/*
+ * Sets up and configures the base requirements for one of sub-modules
+ * providing support for a particular recipe viewer.
+ *
+ * Each recipe viewer is a:
+ *   - Minecraft Mod
+ *
+ * Has a:
+ *   - Generated sourceset containing fabric.mod.json and neoforge.mods.toml based on values provided in the `tla` block
+ *   - test_client run action which runs the game with the testclient jar on the classpath
+ *   - Dependency on :core, :fabric
+ */
+
 plugins {
     id("minecraft-mod")
 }

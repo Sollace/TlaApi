@@ -1,5 +1,9 @@
 import dex.plugins.outlet.v2.util.ReleaseType
 
+/*
+     Adds and configured outlet to provide a list of Minecraft Versions we can tag support for when publishing to modrinth.
+*/
+
 plugins {
     id("io.github.dexman545.outlet")
 }

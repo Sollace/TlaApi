@@ -1,3 +1,8 @@
+/*
+   Sets up common configurations shared across every variant of TLA (Fabric, Neoforge, etc)
+   Right now only used for the :fabric project.
+*/
+
 plugins {
     id("minecraft-library")
 }

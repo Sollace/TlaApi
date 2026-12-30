@@ -1,6 +1,11 @@
 import net.fabricmc.loom.task.RemapJarTask
 import net.fabricmc.loom.util.ZipUtils
 
+/*
+   Sets up a variant of TLA targetting Neoforge.
+   This neccessarily duplicates a lot of what loader-variant is doing.
+*/
+
 plugins {
     id("org.relativitymc.neo-loom-remap")
     id("minecraft-library")

@@ -1,3 +1,13 @@
+/*
+ * Shared logic across every project that uses Fabric API.
+ *
+ * Every Minecraft Mod is a:
+ *  - Minecraft Library
+ * 
+ * Depends On:
+ *  - fabric-loader, fabric-api, yarn
+ */
+
 plugins {
     id("minecraft-library")
 }

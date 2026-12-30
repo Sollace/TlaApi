@@ -1,3 +1,9 @@
+/*
+ * Shared logic across every project.
+ *
+ * Sets up loom, adds minecraft, and configures versions
+ */
+
 plugins {
     id("fabric-loom")
 }
