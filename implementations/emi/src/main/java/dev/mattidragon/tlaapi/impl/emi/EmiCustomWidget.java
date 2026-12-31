@@ -2,7 +2,7 @@ package dev.mattidragon.tlaapi.impl.emi;
 
 import dev.emi.emi.api.widget.Bounds;
 import dev.emi.emi.api.widget.Widget;
-import io.github.mattidragon.tlaapi.api.client.gui.CustomTlaWidget;
+import dev.mattidragon.tlaapi.api.client.gui.CustomTlaWidget;
 import net.minecraft.client.gui.DrawContext;
 
 class EmiCustomWidget extends Widget {

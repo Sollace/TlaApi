@@ -1,7 +1,5 @@
 package dev.mattidragon.tlaapi.impl.jei;
 
-import io.github.mattidragon.tlaapi.api.client.gui.*;
-import io.github.mattidragon.tlaapi.impl.client.TlaApiClient;
 import mezz.jei.api.gui.ITickTimer;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.IRecipeSlotBuilder;
@@ -19,10 +17,12 @@ import org.jetbrains.annotations.Nullable;
 
 import com.mojang.serialization.Codec;
 
+import dev.mattidragon.tlaapi.api.client.gui.*;
 import dev.mattidragon.tlaapi.api.gui.TextureConfig;
 import dev.mattidragon.tlaapi.api.recipe.TlaCategory;
 import dev.mattidragon.tlaapi.api.recipe.TlaIngredient;
 import dev.mattidragon.tlaapi.api.recipe.TlaRecipe;
+import dev.mattidragon.tlaapi.impl.client.TlaApiClient;
 
 import java.util.ArrayList;
 import java.util.Collection;

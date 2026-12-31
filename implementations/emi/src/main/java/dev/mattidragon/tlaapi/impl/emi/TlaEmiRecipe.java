@@ -6,7 +6,7 @@ import dev.emi.emi.api.stack.EmiIngredient;
 import dev.emi.emi.api.stack.EmiStack;
 import dev.emi.emi.api.widget.WidgetHolder;
 import dev.mattidragon.tlaapi.api.recipe.TlaRecipe;
-import io.github.mattidragon.tlaapi.impl.client.TlaApiClient;
+import dev.mattidragon.tlaapi.impl.client.TlaApiClient;
 import net.minecraft.util.Identifier;
 import org.jetbrains.annotations.Nullable;
 

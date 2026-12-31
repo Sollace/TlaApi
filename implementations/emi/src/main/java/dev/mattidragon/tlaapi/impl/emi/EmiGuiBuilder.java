@@ -5,9 +5,9 @@ import dev.emi.emi.api.widget.SlotWidget;
 import dev.emi.emi.api.widget.TextWidget;
 import dev.emi.emi.api.widget.Widget;
 import dev.emi.emi.api.widget.WidgetHolder;
+import dev.mattidragon.tlaapi.api.client.gui.*;
 import dev.mattidragon.tlaapi.api.gui.TextureConfig;
 import dev.mattidragon.tlaapi.api.recipe.TlaIngredient;
-import io.github.mattidragon.tlaapi.api.client.gui.*;
 import net.minecraft.text.Text;
 
 import java.util.List;

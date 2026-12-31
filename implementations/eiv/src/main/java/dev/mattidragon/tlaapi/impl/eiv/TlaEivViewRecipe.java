@@ -10,9 +10,9 @@ import de.crafty.eiv.common.api.recipe.IEivViewRecipe;
 import de.crafty.eiv.common.recipe.inventory.RecipeViewMenu.SlotFillContext;
 import dev.mattidragon.tlaapi.api.recipe.TlaRecipe;
 import dev.mattidragon.tlaapi.impl.Untyped;
+import dev.mattidragon.tlaapi.impl.client.TlaApiClient;
 import de.crafty.eiv.common.recipe.inventory.RecipeViewScreen;
 import de.crafty.eiv.common.recipe.inventory.SlotContent;
-import io.github.mattidragon.tlaapi.impl.client.TlaApiClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.ingame.HandledScreen;
 

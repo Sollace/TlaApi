@@ -3,14 +3,14 @@ package dev.mattidragon.tlaapi.testmod;
 import java.util.List;
 import java.util.function.DoubleSupplier;
 
+import dev.mattidragon.tlaapi.api.client.StackDragHandler;
+import dev.mattidragon.tlaapi.api.client.gui.TlaBounds;
+import dev.mattidragon.tlaapi.api.client.plugin.ClientPluginContext;
+import dev.mattidragon.tlaapi.api.client.plugin.TlaApiClientPlugin;
 import dev.mattidragon.tlaapi.api.gui.TextureConfig;
 import dev.mattidragon.tlaapi.api.recipe.TlaIngredient;
 import dev.mattidragon.tlaapi.api.recipe.TlaStack;
 import dev.mattidragon.tlaapi.testmod.content.TestScreen;
-import io.github.mattidragon.tlaapi.api.client.StackDragHandler;
-import io.github.mattidragon.tlaapi.api.client.gui.TlaBounds;
-import io.github.mattidragon.tlaapi.api.client.plugin.ClientPluginContext;
-import io.github.mattidragon.tlaapi.api.client.plugin.TlaApiClientPlugin;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
