@@ -4,6 +4,7 @@ import java.util.Collection;
 import java.util.Optional;
 import java.util.function.Supplier;
 
+import org.jetbrains.annotations.ApiStatus;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
@@ -22,6 +23,7 @@ import net.minecraft.util.Identifier;
  * underlying mod doesn't provide IDs for its recipes.
  */
 @PluginOnly
+@ApiStatus.Experimental
 public interface StableRecipeIdentifier {
     /**
      * Gets a stable identifier for the supplied recipe

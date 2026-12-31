@@ -5,6 +5,7 @@ import net.minecraft.network.codec.PacketCodec;
 import net.minecraft.recipe.Recipe;
 import net.minecraft.registry.RegistryKey;
 
+import org.jetbrains.annotations.ApiStatus;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
@@ -46,6 +47,12 @@ public interface TlaRecipe {
         return null;
     }
 
+    /**
+     * Returns a stable identifier that attempts to uniquely identify this recipe based on its unique attributes.
+     * <b>
+     * This is used to identify recipes for hiding when recipe viewers don't provide a reliable manner to identify recipes on their own.
+     */
+    @ApiStatus.Experimental
     default StableRecipeIdentifier getStableId() {
         return StableRecipeIdentifier.of(this);
     }
