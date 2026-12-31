@@ -45,7 +45,7 @@ val apiJar = tasks.register<Jar>("apiJar") {
     archiveClassifier = "api"
     dependsOn(tasks.remapJar)
     from(zipTree(tasks.remapJar.flatMap{ it.archiveFile }))
-    include("io/github/mattidragon/tlaapi/api/**")
+    include("dev/mattidragon/tlaapi/api/**")
     include("LICENSE")
 }
 

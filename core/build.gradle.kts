@@ -37,6 +37,6 @@ loom {
 }
 
 tasks.getByName<Jar>("sourcesJar") {
-    exclude("io/github/mattidragon/tlaapi/impl/**")
+    exclude("dev/mattidragon/tlaapi/impl/**")
     from(File(rootDir, "LICENSE"))
 }
