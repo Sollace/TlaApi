@@ -1,8 +1,8 @@
 plugins {
     id("maven-publish")
-    id("org.relativitymc.neo-loom-remap") version "1.17-SNAPSHOT" apply false
-    //id("com.modrinth.minotaur") version "2.+"
-    id("org.ajoberstar.reckon") version "0.13.1"
+    alias(libs.plugins.loom.neo) apply false
+    //alias(libs.plugins.minotaur)
+    alias(libs.plugins.reckon)
     id("minecraft-versions-range")
 }
 
@@ -24,6 +24,7 @@ subprojects {
     }
 }
 /*
+TODO: Publishing
 modrinth {
     token.set(System.getenv("MODRINTH_KEY"))
     projectId.set(property("modrinth_project_id") as String)
@@ -32,6 +33,7 @@ modrinth {
     versionName.set("${project.name}-${version}")
     changelog.set("[Changelog](https://github.com/MattiDragon/TlaApi/releases/tag/${version.toString()})")
     loaders.add("fabric")
+    loaders.add("neoforge")
     uploadFile.set(tasks.remapJar)
     outlet.mcVersions().forEach{ver ->
         gameVersions.add(ver)

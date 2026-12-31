@@ -3,10 +3,14 @@
  *
  * Sets up loom, adds minecraft, and configures versions
  */
+import org.gradle.accessors.dm.LibrariesForLibs
 
 plugins {
     id("fabric-loom")
 }
+
+// https://github.com/gradle/gradle/issues/15383
+val libs = the<LibrariesForLibs>()
 
 if (project != rootProject) {
     // Root project configures reckon (only root project can do that)
@@ -15,12 +19,7 @@ if (project != rootProject) {
 
 group = rootProject.group
 
-val minecraftVersion = rootProject.property("minecraft_version") as String
 val minecraftVersionRange = rootProject.property("minecraft_version_range") as String
-val loaderVersion = rootProject.property("loader_version") as String
-val fabricVersion = rootProject.property("fabric_version") as String
-
-val neoforgeVersion = rootProject.property("neoforge_version") as String
 
 java {
     toolchain {
@@ -29,7 +28,7 @@ java {
 }
 
 dependencies {
-    minecraft("com.mojang:minecraft:${minecraftVersion}")
+    minecraft(libs.minecraft)
 }
 
 tasks.processResources  {
@@ -37,15 +36,15 @@ tasks.processResources  {
     filesMatching("fabric.mod.json") {
         expand(
           "version" to project.version.toString(),
-          "loader_version" to loaderVersion,
-          "fabric_version" to fabricVersion,
+          "loader_version" to (libs.versions.fabricLoader.get() as String),
+          "fabric_version" to (libs.versions.fabric.get() as String),
           "minecraft_version" to minecraftVersionRange
         )
     }
     filesMatching("neoforge.mod.toml") {
         expand(
           "version" to project.version.toString(),
-          "neo_version" to "[${neoforgeVersion},)", // >=neoforgeVersion
+          "neo_version" to "[${libs.versions.neoforge.get()},)", // >=neoforgeVersion
           "minecraft_version" to convertToMavenVersionRange(minecraftVersionRange)
         )
     }

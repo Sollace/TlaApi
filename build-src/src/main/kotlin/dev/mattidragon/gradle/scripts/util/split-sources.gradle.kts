@@ -22,6 +22,10 @@ tasks.eclipse {
     doLast { createRequiredResourceDirs() }
 }
 
+tasks.check {
+    doLast { createRequiredResourceDirs() }
+}
+
 tasks.processResources  {
     doLast { createRequiredResourceDirs() }
 }

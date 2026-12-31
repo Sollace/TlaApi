@@ -15,9 +15,16 @@ repositories {
 }
 
 dependencies {
-    implementation("com.google.code.gson:gson:2.14.0")
-    implementation("fabric-loom:fabric-loom.gradle.plugin:1.10-SNAPSHOT")
-    implementation("org.relativitymc.neo-loom-remap:org.relativitymc.neo-loom-remap.gradle.plugin:1.17-SNAPSHOT")
-    implementation("org.ajoberstar.reckon:org.ajoberstar.reckon.gradle.plugin:0.13.1")
-    implementation("io.github.dexman545.outlet:io.github.dexman545.outlet.gradle.plugin:1.9.0")
+    implementation(libs.gson)
+    implementation(plugin(libs.plugins.loom.fabric))
+    implementation(plugin(libs.plugins.loom.neo))
+    implementation(plugin(libs.plugins.reckon))
+    implementation(plugin(libs.plugins.outlet))
+
+    // Required for conventional plugins to use the version catalogue
+    // https://github.com/gradle/gradle/issues/15383
+    implementation(files(libs.javaClass.superclass.protectionDomain.codeSource.location))
 }
+
+fun DependencyHandlerScope.plugin(plugin: Provider<PluginDependency>) =
+    plugin.map { "${it.pluginId}:${it.pluginId}.gradle.plugin:${it.version}" }

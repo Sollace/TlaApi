@@ -7,26 +7,26 @@
  * Depends On:
  *  - fabric-loader, fabric-api, yarn
  */
+import org.gradle.accessors.dm.LibrariesForLibs
 
 plugins {
     id("minecraft-library")
 }
 
-val yarnMappings = rootProject.property("yarn_mappings") as String
-val loaderVersion = rootProject.property("loader_version") as String
-val fabricVersion = rootProject.property("fabric_version") as String
+// https://github.com/gradle/gradle/issues/15383
+val libs = the<LibrariesForLibs>()
 
 dependencies {
-    mappings("net.fabricmc:yarn:${yarnMappings}:v2")
-    modImplementation("net.fabricmc:fabric-loader:${loaderVersion}")
-    modImplementation("net.fabricmc.fabric-api:fabric-api:${fabricVersion}")
+    mappings(variantOf(libs.fabric.yarn) { classifier("v2") })
+    modImplementation(libs.fabric.loader)
+    modImplementation(libs.fabric.api)
 
     implementation(project(":core", "namedElements"))
 }
 
 configurations.all {
     resolutionStrategy {
-        force("net.fabricmc:fabric-loader:${loaderVersion}")
-        force("net.fabricmc.fabric-api:fabric-api:${fabricVersion}")
+        force(libs.fabric.loader)
+        force(libs.fabric.api)
     }
 }

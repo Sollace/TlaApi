@@ -1,0 +1,67 @@
+[versions]
+loom-fabric = "1.10-SNAPSHOT"
+loom-neo = "1.17-SNAPSHOT"
+
+minecraft = "1.21.5"
+yarnMappings = "1.21.5+build.1"
+yarnMappings_neo = "1.21+build.4"
+fabricLoader = "0.18.6"
+devlogin = "3.5.1"
+
+fabric = "0.128.2+1.21.5"
+neoforge = "21.5.101"
+
+rei = "19.0.809"
+rei_architectury = "16.1.4"
+rei_cloth_config = "15.0.130"
+
+emi = "1.1.12+1.21"
+jei = "21.4.0.27"
+eiv = "3.0.2+1.21.5"
+
+[libraries]
+fabric-api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric" }
+fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabricLoader" }
+fabric-yarn = { module = "net.fabricmc:yarn", version.ref = "yarnMappings" }
+fabric-yarn-neo = { module = "dev.architectury:yarn-mappings-patch-neoforge", version.ref = "yarnMappings_neo" }
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+
+neoforge = { module = "net.neoforged:neoforge", version.ref = "neoforge" }
+
+# Allows testing with an authenticaed account
+devlogin = { module = "com.ptsmods:devlogin", version.ref = "devlogin" }
+
+# REI
+## https://modrinth.com/mod/rei/versions?g=1.21.5
+## https://github.com/shedaniel/RoughlyEnoughItems/tree/19.x-1.21.5
+rei-api = { module = "me.shedaniel:RoughlyEnoughItems-api-fabric", version.ref = "rei" }
+rei-plugin-default = { module = "me.shedaniel:RoughlyEnoughItems-default-plugin-fabric", version.ref = "rei" }
+rei-all = { module = "me.shedaniel:RoughlyEnoughItems-fabric", version.ref = "rei" }
+rei-architectury = { module = "dev.architectury:architectury-fabric", version.ref = "rei_architectury" }
+rei-config = { module = "me.shedaniel.cloth:cloth-config-fabric", version.ref = "rei_cloth_config" }
+
+# EMI [not available for 1.21.5 :(] 
+## https://modrinth.com/mod/emi/versions?g=1.21.5
+emi = { module = "dev.emi:emi-fabric", version.ref = "emi" }
+
+# JEI
+## https://modrinth.com/mod/jei/versions?g=1.21.5
+## https://maven.blamejared.com/mezz/jei/jei-1.21.5-fabric/maven-metadata.xml
+## https://github.com/mezz/JustEnoughItems/tree/1.21.5
+jei-api-fabric = { module = "mezz.jei:jei-1.21.5-fabric-api", version.ref = "jei" }
+jei-fabric = { module = "mezz.jei:jei-1.21.5-fabric", version.ref = "jei" }
+
+# EIV
+## https://modrinth.com/mod/eiv/version/3.0.2+1.21.5
+eiv-fabric = { module = "maven.modrinth:eiv", version.ref = "eiv" }
+
+# Used by build-src
+gson = "com.google.code.gson:gson:2.14.0"
+
+[plugins]
+loom-fabric = { id = "fabric-loom", version.ref = "loom-fabric" }
+loom-neo = { id = "org.relativitymc.neo-loom-remap", version.ref = "loom-neo" }
+reckon = { id = "org.ajoberstar.reckon", version = "0.13.1" }
+outlet = { id = "io.github.dexman545.outlet", version = "1.9.0" }
+
+minotaur = { id = "com.modrinth.minotaur", version = "2.+" }
