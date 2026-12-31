@@ -52,12 +52,12 @@ class TlaEmiRecipe implements EmiRecipe {
 
     @Override
     public int getDisplayWidth() {
-        return recipe.getCategory().getDisplayWidth();
+        return recipe.getCategory().displayWidth();
     }
 
     @Override
     public int getDisplayHeight() {
-        return recipe.getCategory().getDisplayHeight();
+        return recipe.getCategory().displayHeight();
     }
 
     @Override

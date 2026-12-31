@@ -12,25 +12,25 @@ class TlaEmiRecipeCategory extends EmiRecipeCategory {
     final TlaCategory category;
 
     public TlaEmiRecipeCategory(TlaCategory category) {
-        super(category.getId(),
-                EmiUtils.iconToRenderable(category.getIcon()),
-                EmiUtils.iconToRenderable(category.getSimpleIcon()),
+        super(category.id(),
+                EmiUtils.iconToRenderable(category.icon()),
+                EmiUtils.iconToRenderable(category.simpleIcon()),
                 getComparator(category));
         this.category = category;
     }
 
     private static Comparator<EmiRecipe> getComparator(TlaCategory category) {
-        if (category.getRecipeComparator() == null) return EmiRecipeSorting.none();
+        if (category.recipeComparator() == null) return EmiRecipeSorting.none();
         return Comparator.comparing(recipe -> {
             if (recipe instanceof TlaEmiRecipe tlaRecipe) {
                 return tlaRecipe.getUnderlying();
             }
             return null;
-        }, Comparator.nullsLast(category.getRecipeComparator()));
+        }, Comparator.nullsLast(category.recipeComparator()));
     }
 
     @Override
     public Text getName() {
-        return category.getName();
+        return category.name();
     }
 }

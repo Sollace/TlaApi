@@ -115,7 +115,7 @@ public class TlaApiEmiPlugin implements EmiPlugin {
         private EmiImplementation(EmiRegistry registry, PluginLoader.BootstrapContext bootstrapContext) {
             this.registry = registry;
             this.bootstrapContext = bootstrapContext;
-            this.bootstrapContext.registerCategoryProvider(id -> builtInCategories.values().stream().filter(category -> category.getId().equals(id)).findFirst().orElse(null));
+            this.bootstrapContext.registerCategoryProvider(id -> builtInCategories.values().stream().filter(category -> category.id().equals(id)).findFirst().orElse(null));
             this.recipeManager = RecipeManager.of(bootstrapContext.getWorld().getRegistryManager(), registry.getRecipeManager());
         }
 
@@ -353,31 +353,29 @@ public class TlaApiEmiPlugin implements EmiPlugin {
     }
 
     private record WrappedEmiCategory(BuiltInRecipeCategory type, EmiRecipeCategory category, int[] size) implements TlaCategory, RecipeViewerOwned {
-        private static final CategoryIcon ICON = CategoryIcon.stack(TlaStack.empty());
-
         @Override
-        public Identifier getId() {
+        public Identifier id() {
             return category.getId();
         }
 
         @Override
-        public int getDisplayHeight() {
+        public int displayHeight() {
             return size[1];
         }
 
         @Override
-        public int getDisplayWidth() {
+        public int displayWidth() {
             return size[0];
         }
 
         @Override
-        public CategoryIcon getIcon() {
-            return ICON;
+        public CategoryIcon icon() {
+            return CategoryIcon.empty();
         }
 
         @Override
-        public CategoryIcon getSimpleIcon() {
-            return ICON;
+        public CategoryIcon simpleIcon() {
+            return CategoryIcon.empty();
         }
 
         @Override

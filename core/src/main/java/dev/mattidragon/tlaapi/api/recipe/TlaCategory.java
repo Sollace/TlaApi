@@ -18,41 +18,41 @@ import java.util.Comparator;
  */
 @PluginsExtend
 public interface TlaCategory {
-    Codec<TlaCategory> CODEC = Identifier.CODEC.xmap(PluginLoader::getCategory, TlaCategory::getId);
-    PacketCodec<ByteBuf, TlaCategory> PACKET_CODEC = Identifier.PACKET_CODEC.xmap(PluginLoader::getCategory, TlaCategory::getId);
+    Codec<TlaCategory> CODEC = Identifier.CODEC.xmap(PluginLoader::getCategory, TlaCategory::id);
+    PacketCodec<ByteBuf, TlaCategory> PACKET_CODEC = Identifier.PACKET_CODEC.xmap(PluginLoader::getCategory, TlaCategory::id);
 
     /**
      * Provides a unique identifier for this category.
      * The identifier should usually match the represented recipe type.
      */
-    Identifier getId();
+    Identifier id();
 
     /**
      * Provides the name of this category.
      * @apiNote The default implementation returns a translatable text component with the translation key
      * {@code tla.category.<namespace>.<path>}.
      */
-    default Text getName() {
-        return Text.translatable(getId().toTranslationKey("tla.category"));
+    default Text name() {
+        return Text.translatable(id().toTranslationKey("tla.category"));
     }
 
     /**
      * Provides the height of recipes in this category.
      * @implNote This method exists because REI requires categories to define the size of recipes.
      */
-    int getDisplayHeight();
+    int displayHeight();
 
     /**
      * Provides the width of recipes in this category.
      * @implNote This method exists because REI requires categories to define the size of recipes.
      */
-    int getDisplayWidth();
+    int displayWidth();
 
     /**
      * Returns the primary icon of this category. This icon is used in the recipe viewer tab.
      * It's recommended to use the primary crafting block for the recipe here.
      */
-    CategoryIcon getIcon();
+    CategoryIcon icon();
 
     /**
      * Returns a simplified icon for this category. This icon is used in the EMI recipe tree.
@@ -60,14 +60,14 @@ public interface TlaCategory {
      * It's recommended to use a 16x16 white on transparent line art of the primary crafting block for the recipe here.
      * You can look at the default icons in EMI for inspiration.
      */
-    CategoryIcon getSimpleIcon();
+    CategoryIcon simpleIcon();
 
     /**
      * Returns a comparator for ordering recipes in this category.
      * Returning null will fall back to the default ordering.
      * @implNote This is only respected by the EMI implementation as REI doesn't seem to support custom ordering.
      */
-    default @Nullable Comparator<TlaRecipe> getRecipeComparator() {
+    default @Nullable Comparator<TlaRecipe> recipeComparator() {
         return null;
     }
 }

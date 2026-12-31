@@ -109,7 +109,7 @@ public class TlaApiJeiPlugin implements IModPlugin {
         if (category instanceof TlaApiJeiPluginContext.BuiltInTlaCategory builtIn) {
             return Untyped.cast(builtIn.type());
         }
-        return Objects.requireNonNull(context.get().preparedCategories.get(category), "Category " + category.getId() + " must be registered").getRecipeType();
+        return Objects.requireNonNull(context.get().preparedCategories.get(category), "Category " + category.id() + " must be registered").getRecipeType();
     }
 
     @Override
@@ -254,7 +254,7 @@ public class TlaApiJeiPlugin implements IModPlugin {
     public void registerRecipeTransferHandlers(IRecipeTransferRegistration registration) {
         var context = this.context.get();
         context.transferHandlers.forEach(handler -> {
-            registration.getJeiHelpers().getRecipeType(handler.category().getId()).ifPresentOrElse(type -> {
+            registration.getJeiHelpers().getRecipeType(handler.category().id()).ifPresentOrElse(type -> {
                 registration.addRecipeTransferHandler(new IRecipeTransferInfo<>() {
                     @Override
                     public Class<? extends ScreenHandler> getContainerClass() {
@@ -293,7 +293,7 @@ public class TlaApiJeiPlugin implements IModPlugin {
                         return handler.placementHandler().getInputSlots(Untyped.cast(container)).toList();
                     }
                 });
-            }, () -> TlaApi.LOGGER.error("Cannot register placement handler for unknown recipe category {}", handler.category().getId()));
+            }, () -> TlaApi.LOGGER.error("Cannot register placement handler for unknown recipe category {}", handler.category().id()));
 
         });
     }

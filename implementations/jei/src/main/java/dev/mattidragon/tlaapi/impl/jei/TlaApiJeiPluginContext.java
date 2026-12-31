@@ -157,7 +157,7 @@ class TlaApiJeiPluginContext implements PluginContext, ClientPluginContextBacken
             return jeiCategory;
         }
 
-        helpers.getRecipeType(category.getId());
+        helpers.getRecipeType(category.id());
         return null;
     }
 
@@ -300,31 +300,24 @@ class TlaApiJeiPluginContext implements PluginContext, ClientPluginContextBacken
     record ExclusionZoneProvider<T extends HandledScreen<?>>(Class<T> clazz, Function<T, ? extends Iterable<TlaBounds>> provider) {}
     record TransferHandler<C extends ScreenHandler, T extends HandledScreen<C>>(ScreenHandlerType<C> type, TlaCategory category, RecipePlacementHandler<C> placementHandler) {}
     record BuiltInTlaCategory(BuiltInRecipeCategory category, IRecipeType<?> type, Identifier id, int[] size) implements TlaCategory, RecipeViewerOwned {
-        static final CategoryIcon ICON = CategoryIcon.stack(TlaStack.empty());
-
         @Override
-        public Identifier getId() {
-            return id;
-        }
-
-        @Override
-        public int getDisplayHeight() {
+        public int displayHeight() {
             return size[1];
         }
 
         @Override
-        public int getDisplayWidth() {
+        public int displayWidth() {
             return size[0];
         }
 
         @Override
-        public CategoryIcon getIcon() {
-            return ICON;
+        public CategoryIcon icon() {
+            return CategoryIcon.empty();
         }
 
         @Override
-        public CategoryIcon getSimpleIcon() {
-            return ICON;
+        public CategoryIcon simpleIcon() {
+            return CategoryIcon.empty();
         }
 
         @Override

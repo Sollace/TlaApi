@@ -9,32 +9,32 @@ import net.minecraft.util.Identifier;
 
 public class TestCategory implements TlaCategory {
     @Override
-    public Identifier getId() {
+    public Identifier id() {
         return Identifier.of("testmod", "test_recipe");
     }
 
     @Override
-    public Text getName() {
+    public Text name() {
         return Text.literal("Test Category");
     }
 
     @Override
-    public int getDisplayHeight() {
+    public int displayHeight() {
         return 40;
     }
 
     @Override
-    public int getDisplayWidth() {
+    public int displayWidth() {
         return 72;
     }
 
     @Override
-    public CategoryIcon getIcon() {
+    public CategoryIcon icon() {
         return CategoryIcon.item(Items.ACACIA_LOG);
     }
 
     @Override
-    public CategoryIcon getSimpleIcon() {
+    public CategoryIcon simpleIcon() {
         return CategoryIcon.texture(TextureConfig.builder().texture(Identifier.ofVanilla("textures/block/stone.png")).fullSize(16, 16).build());
     }
 }

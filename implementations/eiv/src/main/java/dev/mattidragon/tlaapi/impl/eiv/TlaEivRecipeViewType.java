@@ -46,17 +46,17 @@ class TlaEivRecipeViewType implements IEivRecipeViewType {
 
     @Override
     public int getDisplayHeight() {
-        return category.getDisplayHeight();
+        return category.displayHeight();
     }
 
     @Override
     public Text getDisplayName() {
-        return category.getName();
+        return category.name();
     }
 
     @Override
     public int getDisplayWidth() {
-        return category.getDisplayWidth();
+        return category.displayWidth();
     }
 
     @Override
@@ -66,7 +66,7 @@ class TlaEivRecipeViewType implements IEivRecipeViewType {
 
     @Override
     public ItemStack getIcon() {
-        return switch (category.getIcon()) {
+        return switch (category.icon()) {
             case CategoryIcon.EmptyIcon empty -> ItemStack.EMPTY;
             case CategoryIcon.StackIcon stack -> EivUtil.convertStack(stack.stack()).next();
             case CategoryIcon.TextureIcon texture -> ItemStack.EMPTY;
@@ -80,7 +80,7 @@ class TlaEivRecipeViewType implements IEivRecipeViewType {
 
     @Override
     public Identifier getId() {
-        return category.getId();
+        return category.id();
     }
 
     @Override

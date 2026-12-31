@@ -212,7 +212,7 @@ public class ReiImplementation implements PluginContext {
             return;
         }
 
-        categories.put(category, CategoryIdentifier.of(category.getId()));
+        categories.put(category, CategoryIdentifier.of(category.id()));
         bootstrapContext.registerCategory(category);
     }
 
@@ -234,7 +234,7 @@ public class ReiImplementation implements PluginContext {
 
     public CategoryIdentifier<?> getCategoryIdentifier(TlaCategory category) {
         if (category instanceof WrappedEmiCategory builtIn) {
-            return builtIn.id();
+            return builtIn.categoryId();
         }
         return Objects.requireNonNull(categories.get(category), "Category " + category + " not registered");
     }
@@ -294,7 +294,7 @@ public class ReiImplementation implements PluginContext {
     public record PlacementHandler<C extends ScreenHandler>(ScreenHandlerType<C> screenType, TlaCategory category, RecipePlacementHandler<C> placementHandler) {}
     public record WrappedEmiCategory(
             @Nullable BuiltInRecipeCategory type,
-            CategoryIdentifier<?> id,
+            CategoryIdentifier<?> categoryId,
             int[] fallbackSize,
             AtomicReference<DisplayCategory<?>> category,
             AtomicReference<Supplier<List<? extends Display>>> display
@@ -304,29 +304,29 @@ public class ReiImplementation implements PluginContext {
         }
 
         @Override
-        public Identifier getId() {
-            return id.getIdentifier();
+        public Identifier id() {
+            return categoryId.getIdentifier();
         }
 
         @Override
-        public int getDisplayHeight() {
+        public int displayHeight() {
             DisplayCategory<?> i = category.get();
             return i == null ? fallbackSize[1] : i.getDisplayHeight();
         }
 
         @Override
-        public int getDisplayWidth() {
+        public int displayWidth() {
             DisplayCategory<?> i = category.get();
             return i == null ? fallbackSize[0] : display.get().get().stream().mapToInt(d -> i.getDisplayWidth(Untyped.cast(d))).max().orElse(fallbackSize[0]);
         }
 
         @Override
-        public CategoryIcon getIcon() {
+        public CategoryIcon icon() {
             return CategoryIcon.empty();
         }
 
         @Override
-        public CategoryIcon getSimpleIcon() {
+        public CategoryIcon simpleIcon() {
             return CategoryIcon.empty();
         }
 

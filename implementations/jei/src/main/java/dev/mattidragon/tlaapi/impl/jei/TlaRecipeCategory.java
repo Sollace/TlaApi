@@ -27,8 +27,8 @@ class TlaRecipeCategory implements IRecipeCategory<PreparedRecipe> {
 
     public TlaRecipeCategory(IJeiHelpers helpers, TlaCategory category) {
         this.category = category;
-        this.type = IRecipeType.create(category.getId().getNamespace(), category.getId().getPath(), PreparedRecipe.class);
-        this.icon = JeiUtils.iconToDrawable(helpers, category.getIcon());
+        this.type = IRecipeType.create(category.id().getNamespace(), category.id().getPath(), PreparedRecipe.class);
+        this.icon = JeiUtils.iconToDrawable(helpers, category.icon());
     }
 
     @Override
@@ -38,17 +38,17 @@ class TlaRecipeCategory implements IRecipeCategory<PreparedRecipe> {
 
     @Override
     public Text getTitle() {
-        return category.getName();
+        return category.name();
     }
 
     @Override
     public int getWidth() {
-        return category.getDisplayWidth();
+        return category.displayWidth();
     }
 
     @Override
     public int getHeight() {
-        return category.getDisplayHeight();
+        return category.displayHeight();
     }
 
     @Override

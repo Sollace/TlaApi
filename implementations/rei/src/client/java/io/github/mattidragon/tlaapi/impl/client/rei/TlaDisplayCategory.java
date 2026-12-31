@@ -34,12 +34,12 @@ public class TlaDisplayCategory implements DisplayCategory<TlaDisplay> {
 
     @Override
     public Text getTitle() {
-        return category.getName();
+        return category.name();
     }
 
     @Override
     public Renderer getIcon() {
-        return TlaWidgets.iconToRenderer(category.getIcon());
+        return TlaWidgets.iconToRenderer(category.icon());
     }
 
     @Override
@@ -51,11 +51,11 @@ public class TlaDisplayCategory implements DisplayCategory<TlaDisplay> {
 
     @Override
     public int getDisplayHeight() {
-        return category.getDisplayHeight() + 10;
+        return category.displayHeight() + 10;
     }
 
     @Override
     public int getDisplayWidth(TlaDisplay display) {
-        return category.getDisplayWidth() + 10;
+        return category.displayWidth() + 10;
     }
 }

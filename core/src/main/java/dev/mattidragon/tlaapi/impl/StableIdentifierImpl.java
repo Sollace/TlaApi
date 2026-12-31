@@ -39,7 +39,7 @@ public record StableIdentifierImpl(
 
     private Optional<Identifier> lookupId() {
         return Optional.of(IDS.computeIfAbsent(this, self -> {
-            return self.category().getId().withPath(p -> {
+            return self.category().id().withPath(p -> {
                 var outId = getOutId(self.results());
                 var inId = getOutId(self.ingredients());
                 return String.join("/", p, inId.getNamespace(), inId.getPath(), outId.getNamespace(), outId.getPath());

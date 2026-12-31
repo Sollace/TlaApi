@@ -42,7 +42,7 @@ class PreparedRecipe {
         this.helpers = helpers;
         this.recipe = recipe;
         var category = recipe.getCategory();
-        var bounds = new TlaBounds(0, 0, category.getDisplayWidth(), category.getDisplayHeight());
+        var bounds = new TlaBounds(0, 0, category.displayWidth(), category.displayHeight());
         TlaApiClient.getGui(recipe).buildGui(recipe, new GuiBuilderImpl(bounds));
     }
 

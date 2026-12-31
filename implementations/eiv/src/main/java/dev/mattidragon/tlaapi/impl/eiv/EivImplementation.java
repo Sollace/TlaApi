@@ -246,13 +246,13 @@ public class EivImplementation implements PluginContext, ClientPluginContextBack
             return builtIn.viewType();
         }
 
-        var eivCategory = categories.get(category.getId());
+        var eivCategory = categories.get(category.id());
         if (eivCategory != null) {
             return eivCategory;
         }
 
         return getVanillaCategory(category)
-                .map(type -> VANILLA_CATEGORIES.get(type))
+                .map(VANILLA_CATEGORIES::get)
                 .orElse(null);
     }
 
@@ -262,7 +262,7 @@ public class EivImplementation implements PluginContext, ClientPluginContextBack
             return;
         }
         var eivCategory = new TlaEivRecipeViewType(category);
-        categories.put(category.getId(), eivCategory);
+        categories.put(category.id(), eivCategory);
         bootstrapContext.registerCategory(category);
     }
 
@@ -283,7 +283,7 @@ public class EivImplementation implements PluginContext, ClientPluginContextBack
 
     @Override
     public void addWorkstation(TlaCategory category, TlaIngredient... workstations) {
-        Objects.requireNonNull(categories.get(category.getId()), "Category " + category.getId() + " was not registered")
+        Objects.requireNonNull(categories.get(category.id()), "Category " + category.id() + " was not registered")
             .craftReferences
             .addAll(List.of(workstations).stream().flatMap(EivUtil::getAsItemStacks).distinct().toList());
     }
@@ -408,27 +408,27 @@ public class EivImplementation implements PluginContext, ClientPluginContextBack
     private record ExclusionZone<T extends Screen>(Identifier id, Class<T> clazz, TlaBounds.Collection<T> bounds) {}
     private record BuiltInCategory(BuiltInRecipeCategory category, IEivRecipeViewType viewType) implements TlaCategory, RecipeViewerOwned {
         @Override
-        public Identifier getId() {
+        public Identifier id() {
             return viewType.getId();
         }
 
         @Override
-        public int getDisplayHeight() {
+        public int displayHeight() {
             return viewType.getDisplayHeight();
         }
 
         @Override
-        public int getDisplayWidth() {
+        public int displayWidth() {
             return viewType.getDisplayWidth();
         }
 
         @Override
-        public CategoryIcon getIcon() {
+        public CategoryIcon icon() {
             return CategoryIcon.stack(TlaStack.of(viewType.getIcon()));
         }
 
         @Override
-        public CategoryIcon getSimpleIcon() {
+        public CategoryIcon simpleIcon() {
             return CategoryIcon.empty();
         }
 

@@ -141,7 +141,7 @@ public class TlaApi {
 
         @Override
         public void registerCategory(TlaCategory category) {
-            categories.put(category.getId(), category);
+            categories.put(category.id(), category);
         }
 
         public TlaCategory getCategory(Identifier id) {
